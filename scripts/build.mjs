@@ -3,7 +3,7 @@ import { mkdirSync, copyFileSync, writeFileSync, rmSync } from "node:fs";
 const nm = "node_modules/";
 rmSync("www", { recursive: true, force: true });
 mkdirSync("www/vendor/fonts", { recursive: true });
-copyFileSync("src/index.html", "www/index.html");
+for (const f of ["index.html","manifest.webmanifest","icon-192.png","icon-512.png"]) copyFileSync("src/"+f, "www/"+f);
 copyFileSync(nm + "lucide/dist/umd/lucide.min.js", "www/vendor/lucide.min.js");
 const fonts = [
   ["Atkinson Hyperlegible", 400, "@fontsource/atkinson-hyperlegible/files/atkinson-hyperlegible-latin-400-normal.woff2"],

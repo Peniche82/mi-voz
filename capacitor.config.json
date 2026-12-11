@@ -1,0 +1,9 @@
+{
+  "appId": "mx.mivoz.app",
+  "appName": "Mi Voz",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true
+  }
+}
